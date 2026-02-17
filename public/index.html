@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Traffic Update</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="hero">
+        <p class="eyebrow">Traffic Update</p>
+        <h1>ETA Monitor</h1>
+        <p class="subhead">From your location to destination, with alerts when traffic gets heavy.</p>
+      </header>
+
+      <section class="card">
+        <div class="route">
+          <div>
+            <p class="label">From</p>
+            <p class="value" id="from">12.831059, 80.048795</p>
+          </div>
+          <div>
+            <p class="label">To</p>
+            <p class="value" id="to">12.861653, 80.079458</p>
+          </div>
+        </div>
+
+        <div class="eta">
+          <div class="eta-mins" id="eta">--</div>
+          <div class="eta-label">minutes</div>
+        </div>
+
+        <div class="distance">
+          <p class="label">Distance</p>
+          <p class="value" id="distance">-- km</p>
+        </div>
+
+        <div class="routes-container">
+          <p class="label">All Routes</p>
+          <div class="routes-list" id="routesList"></div>
+        </div>
+
+        <div class="status" id="status">Ready to check traffic.</div>
+
+        <div class="actions">
+          <button id="check">Check now</button>
+        </div>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
